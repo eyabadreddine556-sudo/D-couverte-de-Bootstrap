@@ -10,7 +10,7 @@
 
   <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
     <div class="container">
-      <a class="navbar-brand" href="#">Dossier patient</a>
+      <a class="navbar-brand" href="index.html">Dossier patient</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
               data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
               aria-expanded="false" aria-label="Afficher ou masquer le menu">
@@ -22,14 +22,21 @@
           <li class="nav-item"><a class="nav-link" href="#constantes">Constantes</a></li>
           <li class="nav-item"><a class="nav-link" href="#historique">Historique</a></li>
           <li class="nav-item"><a class="nav-link" href="#saisie">Nouvelle mesure</a></li>
+          <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <main class="container py-4">
-    <h1>Fiche patient</h1>
-    <p class="lead text-body-secondary">Patient fictif : toutes les données de cette page sont inventées.</p>
+
+    <div class="p-5 mb-4 bg-body-tertiary rounded-3">
+      <div class="container-fluid py-3">
+        <h1 class="display-5 fw-bold">Fiche patient</h1>
+        <p class="col-md-8 lead text-body-secondary">Patient fictif : toutes les données de cette page sont inventées.</p>
+        <a class="btn btn-primary btn-lg" href="#saisie">Saisir une nouvelle mesure</a>
+      </div>
+    </div>
 
     <div class="row g-4 mb-4">
 

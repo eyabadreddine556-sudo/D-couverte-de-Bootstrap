@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes de suivi – TP Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Dossier patient</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Afficher ou masquer le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html#identite">Identité</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#constantes">Constantes</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#historique">Historique</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#saisie">Nouvelle mesure</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="notes.html">Notes</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <h1>Notes de suivi</h1>
+    <p class="lead text-body-secondary">Patient fictif : ces notes de suivi sont inventées. Les plus récentes sont en haut.</p>
+
+    <ul class="list-group shadow-sm mb-4">
+      <li class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <strong>Contrôle du matin</strong>
+          <small class="text-body-secondary">26/11/2026 08:00</small>
+        </div>
+        <p class="mb-0">Tension un peu élevée (150/95). Contrôle prévu en fin de journée.</p>
+      </li>
+      <li class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <strong>Alerte</strong>
+          <small class="text-body-secondary">25/11/2026 14:00</small>
+        </div>
+        <p class="mb-0">Tension à 165/100 et SpO₂ à 91 %. Médecin prévenu, surveillance renforcée.</p>
+      </li>
+      <li class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <strong>Constantes normales</strong>
+          <small class="text-body-secondary">24/11/2026 20:00</small>
+        </div>
+        <p class="mb-0">Patient au repos, aucun symptôme signalé.</p>
+      </li>
+    </ul>
+
+    <a class="btn btn-primary" href="index.html">← Retour à la fiche patient</a>
+  </main>
+
+  <footer class="text-center text-body-secondary py-3">
+    <p>TP Bootstrap – Technologies innovantes en santé – données fictives</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
