@@ -27,38 +27,35 @@
     </div>
   </nav>
 
-  <!-- ÉTAPE 3 : ajouter la classe « container » sur <main> -->
-  <main>
+  <main class="container">
     <h1>Fiche patient</h1>
     <p>Patient fictif : toutes les données de cette page sont inventées.</p>
 
-    <!-- ÉTAPE 3 : ce <div> devient une ligne de grille (row), chaque <section> devient une colonne -->
-    <div>
+    <div class="row g-4">
 
-      <section id="identite">
-        <!-- ÉTAPE 3 : ce <div> devient une card -->
-        <div>
-          <h2>Identité</h2>
-          <ul>
-            <li><strong>Nom :</strong> Trabelsi</li>
-            <li><strong>Prénom :</strong> Yassine</li>
-            <li><strong>Âge :</strong> 54 ans</li>
-            <li><strong>N° de dossier :</strong> 2026-0042</li>
-            <li><strong>Service :</strong> Cardiologie</li>
-            <li><strong>Motif de suivi :</strong> Hypertension artérielle</li>
+      <section id="identite" class="col-12 col-md-6">
+        <div class="card h-100">
+          <h2 class="card-header">Identité</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Nom :</strong> Trabelsi</li>
+            <li class="list-group-item"><strong>Prénom :</strong> Yassine</li>
+            <li class="list-group-item"><strong>Âge :</strong> 54 ans</li>
+            <li class="list-group-item"><strong>N° de dossier :</strong> 2026-0042</li>
+            <li class="list-group-item"><strong>Service :</strong> Cardiologie</li>
+            <li class="list-group-item"><strong>Motif de suivi :</strong> Hypertension artérielle</li>
           </ul>
         </div>
       </section>
 
-      <section id="constantes">
-        <div>
-          <h2>Dernières constantes</h2>
-          <ul>
-            <li>Mesure du <strong>26/11/2026 à 08:00</strong></li>
-            <li>Tension artérielle <strong>150/95 mmHg</strong></li>
-            <li>Fréquence cardiaque <strong>88 bpm</strong></li>
-            <li>SpO₂ <strong>96 %</strong></li>
-            <li>Température <strong>37,2 °C</strong></li>
+      <section id="constantes" class="col-12 col-md-6">
+        <div class="card h-100">
+          <h2 class="card-header">Dernières constantes</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Mesure du <strong>26/11/2026 à 08:00</strong></li>
+            <li class="list-group-item">Tension artérielle <strong>150/95 mmHg</strong></li>
+            <li class="list-group-item">Fréquence cardiaque <strong>88 bpm</strong></li>
+            <li class="list-group-item">SpO₂ <strong>96 %</strong></li>
+            <li class="list-group-item">Température <strong>37,2 °C</strong></li>
           </ul>
         </div>
       </section>
@@ -113,58 +110,3 @@
             <td>À surveiller</td>
           </tr>
           <tr>
-            <td>24/11/2026 20:00</td>
-            <td>128/82</td>
-            <td>78</td>
-            <td>98</td>
-            <td>36,8</td>
-            <td>Normal</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="saisie">
-      <!-- ÉTAPE 5 : ce <div> devient une card, le <form> utilise la grille et les classes de formulaire -->
-      <div>
-        <h2>Nouvelle mesure</h2>
-        <form>
-          <div>
-            <label for="systolique">Tension systolique (mmHg)</label>
-            <input type="number" id="systolique" name="systolique" min="50" max="250">
-          </div>
-          <div>
-            <label for="diastolique">Tension diastolique (mmHg)</label>
-            <input type="number" id="diastolique" name="diastolique" min="30" max="150">
-          </div>
-          <div>
-            <label for="fc">Fréquence cardiaque (bpm)</label>
-            <input type="number" id="fc" name="fc" min="20" max="250">
-          </div>
-          <div>
-            <label for="spo2">SpO₂ (%)</label>
-            <input type="number" id="spo2" name="spo2" min="50" max="100">
-          </div>
-          <div>
-            <label for="temperature">Température (°C)</label>
-            <input type="number" id="temperature" name="temperature" min="30" max="45" step="0.1">
-          </div>
-          <div>
-            <label for="commentaire">Commentaire</label>
-            <textarea id="commentaire" name="commentaire" rows="3"></textarea>
-          </div>
-          <div>
-            <button type="submit">Enregistrer la mesure</button>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>TP Bootstrap – Technologies innovantes en santé – données fictives</p>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-</body>
-</html>
